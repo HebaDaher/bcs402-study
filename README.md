@@ -21,7 +21,7 @@ Then 21 proofs, grouped into 4 kinds:
 2. A whiteboard drawing that plays the proof line by line
 3. The full answer, with a plain explanation for each line. Practise it with hidden key words, headings only, or a blank page
 4. A memory hook and exam tips
-5. Questions with answers (72 in total)
+5. Questions with answers (73 in total)
 
 There are also flashcards, a "which line comes next?" quiz and a mock exam. Progress is saved in your browser.
 

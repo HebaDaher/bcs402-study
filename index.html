@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BCS 402 Exam Booklet</title>
-<meta name="claude:search" content="Light, friendly study tool for a Computability and Complexity final exam (BCS 402). Tabs for four kinds of proof (in NP, reductions, space, hierarchy), then memory tricks, flashcards and a quiz. Each topic is one card: a short summary, an animated whiteboard story, the exact answer to write in the exam, a memory hook, exam tips and questions. Includes a mock exam.">
+<meta name="claude:search" content="Light, friendly study tool for a Computability and Complexity final exam (BCS 402). Tabs for the basics (symbols, words, classes) and four kinds of proof (in NP, reductions, space, hierarchy), then memory tricks, flashcards and a quiz. Each topic is one card: a short summary, an animated whiteboard story, the exact answer to write in the exam, a memory hook, exam tips and questions. Includes a mock exam.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap">
 <style>
 /* VOICE a friendly teacher, one topic per card
@@ -34,7 +34,7 @@
 .ex{border:1.5px solid #b9a4ee;border-radius:14px;padding:14px 18px 18px;margin-top:16px;background:#fff}.ex .lbl{background:var(--viobg);color:var(--vio)}.exh{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between}.seg{display:inline-flex;flex-wrap:wrap;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:3px;gap:3px}.seg button{border:0;background:none;border-radius:7px;padding:6px 11px;min-height:38px;font-size:14px;font-weight:600;color:var(--mut)}.seg button:hover{color:var(--ink)}.seg button[aria-pressed=true]{background:var(--vio);color:#fff}
 .ask{font-weight:700;font-size:18px;margin:10px 0 2px}.how{color:var(--mut)}.ls{list-style:none;padding:0;margin-top:6px}.ls>li{display:flex;gap:11px;padding:8px 10px;margin-inline:-10px;border-radius:10px;transition:background .3s}.ls>li.now{background:var(--ambbg);box-shadow:inset 0 0 0 1.5px #f0cf6a}.ls .n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--viobg);color:var(--vio);font-weight:700;font-size:14px;display:grid;place-items:center}.ls ul{padding-left:1.1em}.ls>li>div{flex:1}.k{background:#fff0a8;border-radius:4px;padding:0 3px;margin:0 -1px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .blank{background:var(--viobg);border-bottom:2px solid var(--vio);border-radius:4px 4px 0 0;padding:0 4px;cursor:pointer;user-select:none;-webkit-box-decoration-break:clone;box-decoration-break:clone}.blank:hover{background:#e0d4fd}.blank>span{visibility:hidden}.tap{display:block;width:100%;text-align:left;border:1.5px dashed #b9a4ee;background:#faf8ff;border-radius:8px;min-height:44px;padding:6px 12px;color:var(--mut)}.tap:hover{background:var(--viobg)}
-.ans{display:table;max-width:100%;margin:10px auto 0;border:2px solid var(--ink);border-radius:6px;padding:7px 18px;font-weight:700;font-size:19px;text-align:center}.ans .m{white-space:normal}.paper{border-radius:10px;background:repeating-linear-gradient(#fff 0 35px,#d5e4f7 35px 36px);min-height:180px;display:grid;place-items:center;text-align:center;margin:12px 0}.paper span{background:#fff;padding:4px 14px;font-family:var(--hand)}.tick{flex:none;width:30px;height:30px;border:2px solid var(--vio);border-radius:8px;background:#fff;color:#fff;font-weight:800;line-height:1;padding:0}.tick[aria-pressed=true]{background:#16a871;border-color:#16a871}.msg{font-weight:700;margin-top:12px}.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.pl{font-family:var(--hand);color:var(--vio);margin-top:3px!important;line-height:1.45}.gd{display:grid;gap:8px;margin-top:10px}.gd a{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:4px 18px;background:var(--ambbg);border:1px dashed #e0b23e;border-radius:12px;padding:11px 16px;text-decoration:none;color:var(--ink)}.gd a:hover{background:#fff0bd}.gd a>b{color:var(--amb)}.df{margin:10px 0 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:2px 18px}.df>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:2px 18px;padding:10px 0;border-bottom:1px solid var(--line)}.df>div:last-child{border:0}.df dt{font-weight:700;color:var(--sky)}.df dd{margin:0}.card.wide{grid-column:1/-1;display:flex;gap:16px;align-items:center;background:var(--ambbg);border:1.5px dashed #e0b23e}.ans{display:table;max-width:100%;margin:10px auto 0;border:2px solid var(--ink);border-radius:6px;padding:7px 18px;font-weight:700;font-size:19px;text-align:center}.ans .m{white-space:normal}.paper{border-radius:10px;background:repeating-linear-gradient(#fff 0 35px,#d5e4f7 35px 36px);min-height:180px;display:grid;place-items:center;text-align:center;margin:12px 0}.paper span{background:#fff;padding:4px 14px;font-family:var(--hand)}.tick{flex:none;width:30px;height:30px;border:2px solid var(--vio);border-radius:8px;background:#fff;color:#fff;font-weight:800;line-height:1;padding:0}.tick[aria-pressed=true]{background:#16a871;border-color:#16a871}.msg{font-weight:700;margin-top:12px}.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .hook{background:var(--ambbg);border:1.5px dashed #e0b23e;border-radius:12px;padding:12px 16px;margin-top:14px}.hook .lbl{background:#ffe9a3;color:var(--amb)}.hook p{font-size:19px;font-weight:700;color:var(--amb)}.tip{background:var(--pnkbg);border:1px solid #f3b6d5;border-radius:12px;padding:12px 16px;margin-top:14px}.tip .lbl{background:#fbd2e6;color:var(--pnk)}.tip ul{padding-left:1.1em}.tip li{margin:3px 0}
 .mark{display:flex;justify-content:flex-end;margin-top:16px}.mark button{border:1.5px solid var(--line);background:var(--soft);border-radius:10px;padding:9px 16px;min-height:44px;font-weight:700;color:var(--mut)}.mark button:hover{border-color:#16a871}.mark button.on{background:var(--grnbg);border-color:#16a871;color:var(--grn)}
 .qs details{border:1px solid var(--line);border-radius:12px;margin-top:8px;background:var(--soft)}.qs summary{padding:11px 15px;font-weight:600;cursor:pointer;min-height:44px}.qs summary::marker{color:var(--grn)}.qs details[open] summary{color:var(--grn)}.qs details>div{padding:0 15px 13px}.qs .no{background:linear-gradient(135deg,#10b981,#0ea5e9)}.warn{margin-top:10px;background:var(--redbg);border-radius:8px;padding:8px 12px;font-size:15px}.warn b{color:var(--red)}ol.in,.a ol{padding-left:1.3em}
@@ -50,7 +50,7 @@ svg text{fill:var(--ink);font-family:var(--ui)}svg .b{font-weight:700}svg .blue{
 .set{stroke:var(--blue);stroke-width:2;fill:#eaf6ff}.set.in1{fill:#c4e5fb}[data-grow]{transform-box:fill-box;transform-origin:center;transition:transform 1s}[data-grow].grow{transform:translateY(-18px) scale(1.667,1.605)}circle.pt{fill:var(--red)}.pt2{fill:#ffd95e;stroke:var(--ink);stroke-width:1.5}.axis{fill:none;stroke:#42506d;stroke-width:1.5}.curve{fill:none;stroke-width:3.5;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.4s,opacity .2s}.curve.on{stroke-dashoffset:0}svg .curve.red{stroke:var(--red);fill:none}svg .curve.blue{stroke:var(--blue);fill:none}
 .tn{fill:#fff;stroke:#7b89a5;stroke-width:1.5}.tn.act{fill:var(--blue);stroke:var(--blue)}.tr.act{stroke:var(--blue);stroke-width:3.5}.tr.act.on{opacity:1!important}.race.used rect{fill:#e3f3fe}.race.hot rect{fill:#ffd95e}.head{fill:var(--red);animation:hd 3.2s steps(5,jump-none) infinite alternate}@keyframes hd{to{transform:translateX(200px)}}
 @media(max-width:900px){.tabs{margin-left:0}.layout{display:block}.side{position:static;height:auto;border:0;background:none;padding:14px 16px 0;display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin}.side h4{display:none}.side a{background:#fff;border:1px solid var(--line);border-radius:99px;white-space:nowrap;flex:none;min-height:42px;padding:6px 14px}.content{padding:18px 18px 70px}.plan ol{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.header{padding:10px 14px}.brand b{font-size:17px}.brand small{display:none}.hero,.cards,.plan,.mem{padding-inline:16px}.content{padding-inline:10px}.topic{padding:18px 14px}.board{padding:10px 8px 14px}.cap{font-size:16px;min-height:124px}.ex{padding:12px 13px 16px}.sl{display:none}.seg button{padding:6px 9px}.pt{font-size:25px}.ctl,.fn{flex-wrap:nowrap}.ctl .btn,.fn .btn{padding:8px 9px;font-size:15px;white-space:nowrap}.mid{padding-inline:12px}.fc{height:440px}.ff{padding:42px 18px 20px}.qz{padding:18px 15px}.cards{grid-template-columns:1fr 1fr;gap:10px}.card{padding:14px}.card span{font-size:14px}}
+@media(max-width:560px){.gd a,.df>div{grid-template-columns:1fr}.df{padding:2px 14px}.header{padding:10px 14px}.brand b{font-size:17px}.brand small{display:none}.hero,.cards,.plan,.mem{padding-inline:16px}.content{padding-inline:10px}.topic{padding:18px 14px}.board{padding:10px 8px 14px}.cap{font-size:16px;min-height:124px}.ex{padding:12px 13px 16px}.sl{display:none}.seg button{padding:6px 9px}.pt{font-size:25px}.ctl,.fn{flex-wrap:nowrap}.ctl .btn,.fn .btn{padding:8px 9px;font-size:15px;white-space:nowrap}.mid{padding-inline:12px}.fc{height:440px}.ff{padding:42px 18px 20px}.qz{padding:18px 15px}.cards{grid-template-columns:1fr 1fr;gap:10px}.card{padding:14px}.card span{font-size:14px}}
 </style>
 <header class="header"><div class="brand"><small>Computability &amp; Complexity study tool</small><b>BCS 402 Final Exam</b></div><div class="pill">Learned: <b id="cnt">0</b> / 21</div><nav class="tabs" role="tablist" id="tabs"></nav></header>
 <div id="app"><section class="hero"><h1>Learn it like a lesson, not like a slide deck 👩‍🏫</h1></section></div>
@@ -71,7 +71,7 @@ const npc=(X,cert,ver,time,Y,id,slide)=>({id,name:`${X} is NP-complete`,ask:`Pro
   {h:'Time',t:time[0]+` Therefore [[${X} ∈ NP]].`,w:time[1],s:2},
   {h:'Part 2, NP-hard',t:`[[${Y}]] is NP-complete and [[$${Y} ≤_p ${X}$]] by the reduction proved above. So ${X} is NP-hard.`,w:`If you could solve ${X} fast, you could solve ${Y} fast, and then everything in NP. If the question is only this one, write the reduction out in full here.`,s:3},
   {h:'Conclusion',t:`${X} is both [[in NP]] and [[NP-hard]].`,w:'Say both halves in the last sentence.',s:4}],
- box:`${X} is NP-complete`,rem:'In NP + NP-hard = NP-complete',one:`In NP (certificate and verifier) + NP-hard ($${Y} ≤_p ${X}$).`});
+ box:`${X} is NP-complete`,tips:['If the exam asks only this question, write the <b>whole reduction</b> in Part 2, not just its name.','The reduction goes <b>from</b> the known NP-complete problem <b>to</b> the new one.'],rem:'In NP + NP-hard = NP-complete',one:`In NP (certificate and verifier) + NP-hard ($${Y} ≤_p ${X}$).`});
 
 const savitchLines=[
  {h:'Configurations',t:'A nondeterministic TM $N$ using $O(f(n))$ space has at most $t = $ [[$2^{O(f(n))}$]] configurations. Repeated configurations can be [[removed]] from an accepting path.',w:'A configuration is one snapshot: state, head position, tape. If a path visits the same snapshot twice, cut out the loop. So a shortest accepting path has at most t steps.'},
@@ -104,11 +104,13 @@ p21:{title:'SAT: checking vs finding',short:'SAT ∈ NP',link:'tools/p21-verifie
   {h:'Verifier, what it does',t:'Given $φ$ and [[certificate $τ$]], substitute the assignment into each clause. Reject if any clause is false. Otherwise, accept.',w:'No search. One row only.'},
   {h:'Verifier, time',t:'[[$O(m)$]]. Polynomial because each clause requires [[constant work]].',w:'Three literals per clause is a constant.'}],
   box:'Solver $O(2^n · m)$, verifier $O(m)$',rem:'The certificate replaces the search',one:'Solver tries $2^n$ rows: $O(2^n · m)$. Verifier checks one: $O(m)$.'}],
- traps:['The certificate must be <b>polynomially short</b>. Say it.','A verifier takes (input, certificate). A decider takes only the input.','NP means <b>nondeterministic polynomial</b>, not "not polynomial". Every problem in P is also in NP.'],
+ traps:['The certificate must be <b>polynomially short</b>. Say it.','NP is about <b>yes/no problems</b>. The verifier only confirms the answer, it does not find it.','A verifier takes (input, certificate). A decider takes only the input.','NP means <b>nondeterministic polynomial</b>, not "not polynomial". Every problem in P is also in NP.'],
  qs:[
  ['Why does the verifier finish in m steps, not 2ⁿ?','It does not search. It is handed the assignment and plugs it in: $m$ clauses × constant work = $O(m)$. The certificate replaces the search.'],
  ['What if the verifier is given a wrong certificate?','Some clause is false, so it rejects that certificate. A yes-instance needs only <b>one</b> certificate that works. For a no-instance, every certificate is rejected.'],
  ['Why is UNSAT thought not to be in NP?','You would have to show that all $2^n$ assignments fail, and no short certificate for that is known. UNSAT is in coNP. Whether NP = coNP is open.'],
+ ['What does the P vs NP question ask?','If a solution can be <b>checked</b> in polynomial time, can it always be <b>found</b> in polynomial time? P = NP would mean yes. Most people believe P ≠ NP, but nobody has proved it.'],
+ ['Why is every problem in P also in NP?','If a decider solves the problem in polynomial time, use it as the verifier and <b>ignore the certificate</b>. So $P ⊆ NP$.'],
  ['Can the solver be smarter than brute force?','In practice yes (DPLL and CDCL solvers). But no algorithm with polynomial <b>worst-case</b> time is known. The known worst case stays exponential.'],
  ['What does PRIMES teach us here?','PRIMES was known to be in NP for decades, and in 2002 the AKS algorithm put it in P. So "in NP" does not mean "no polynomial algorithm exists".'],
  ['Worked example: φ = (x₁ ∨ ¬x₂ ∨ x₃) ∧ (¬x₁ ∨ x₂ ∨ x₄) ∧ (x₂ ∨ ¬x₃ ∨ ¬x₄). Does the verifier accept τ = 1010? Give one τ it accepts.','<b>1010 is rejected:</b> in clause 2, ¬x₁ = 0, x₂ = 0 and x₄ = 0. <b>1100 is accepted:</b> x₁ makes clause 1 true and x₂ makes clauses 2 and 3 true. Brute force would try $2^4 = 16$ rows × 3 clauses = 48 checks.','The link says 0100 is accepted. It is not: clause 1 becomes 0 ∨ 0 ∨ 0. Use 1100.']]},
@@ -123,7 +125,7 @@ p54:{title:'COMPOSITES is in NP',short:'COMPOSITES ∈ NP',link:'tools/p54-compo
   {h:'Correctness',t:'If $n$ is composite, a non-trivial divisor [[exists]]. If $n$ is prime, [[no such divisor]] exists.',w:'So a good certificate exists exactly when the answer is yes.'},
   {h:'Time complexity',t:'Long division requires [[$O((log n)^2)$]] bit operations, which is polynomial in the input size.',w:'School long division on numbers with log n digits.'}],
   box:'COMPOSITES ∈ NP',rem:'Certificate = a divisor. Check 1 < d < n, then n mod d = 0',one:'Certificate = divisor $d$. Check $1 < d < n$ and $n$ mod $d = 0$. $O((log n)^2)$.'}],
- traps:['Polynomial means polynomial in <b>log n</b> (the number of bits), not in n.','1 and n do not count as divisors here. Write <b>1 < d < n</b>.','PRIMES is the complement of COMPOSITES. Both are in NP, and both are in P (AKS, 2002).'],
+ traps:['Polynomial means polynomial in <b>log n</b> (the number of bits), not in n.','1 and n do not count as divisors here. Write <b>1 < d < n</b>.','PRIMES is the complement of COMPOSITES. Both are in NP (PRIMES by Pratt certificates), and both are in P (AKS, 2002).'],
  qs:[
  ['Why is the certificate small?','$d < n$, so $d$ has at most as many bits as $n$: $O(log n)$. You can even pick the smallest divisor, which is at most $√n$ and has about half the bits.'],
  ['Is the verifier polynomial?','Yes. Long division of $n$ by $d$ takes $O((log n)^2)$ bit operations, polynomial in the input size $log n$.'],
@@ -145,6 +147,8 @@ p23:{title:'HAMPATH is in NP',short:'HAMPATH ∈ NP',link:'tools/p23-hampath-ver
  ['Why O(n²)?','Length $O(n)$, distinctness $O(n^2)$ by comparing all pairs, endpoints $O(1)$, edges $O(n)$ lookups in an adjacency matrix. The biggest is $O(n^2)$. With a hash set, distinctness drops to $O(n)$.'],
  ['Why is finding a Hamiltonian path hard?','Brute force tries up to $n!$ orderings, and no polynomial-time algorithm is known. HAMPATH is NP-complete: 3SAT reduces to it.'],
  ['What is the certificate size?','$n$ vertex labels × $O(log n)$ bits each = $O(n log n)$ bits. That is polynomial, as NP requires.'],
+ ['Example: G has 6 vertices S, A, B, C, D, T. The certificate is S, A, C, D, T. Does the verifier accept?','<b>No, it rejects.</b> The length check fails: the sequence has 5 vertices but $n = 6$. Vertex B is never visited, so this is only a path, not a Hamiltonian path.','The animation in the link shows this example and says all checks pass. Do not copy it.'],
+ ['How many orders does brute force try?','Up to $n!$ orders of the vertices. For $n = 20$ that is about $2.4 × 10^{18}$. This is even worse than $2^n$.'],
  ['How does HAMPATH compare to TSP?','TSP adds weights: find a Hamiltonian <b>cycle</b> of minimum total weight. The decision version, "cost ≤ k?", is also NP-complete.']]},
 
 p27:{title:'3SAT to CLIQUE',short:'3SAT ≤ₚ CLIQUE',link:'tools/p27-3sat-clique.html',code:'P27',
@@ -155,11 +159,11 @@ p27:{title:'3SAT to CLIQUE',short:'3SAT ≤ₚ CLIQUE',link:'tools/p27-3sat-cliq
   {h:'Vertices',t:'Create one vertex per [[literal occurrence]], giving [[$3m$ vertices]] divided into $m$ clusters.',w:'If x appears in two clauses, it gets two vertices.'},
   {h:'Edges',t:'Connect two vertices iff',b:['They belong to [[different clauses]].','Their literals are [[not negations]] of each other ($x$ and $¬x$).'],w:'An edge means "these two can both be true". The red dashed pair is x and ¬x, so it gets no edge.'},
   {h:'Correctness (⇒)',t:'If $φ$ is satisfiable, select [[one true literal from each clause]]. These literals are mutually compatible and belong to different clauses, so they form a [[clique of size $m$]].',w:'x = 1 and y = 1 satisfies φ. Pick y, y, x: a triangle.'},
-  {h:'Correctness (⇐)',t:'If $G$ contains a clique of size $m$, it must contain [[exactly one vertex from each clause]] because there are no intra-clause edges. No selected literals contradict each other, so they can all be [[assigned true]], satisfying $φ$.',w:'Read the assignment back from the triangle.'},
+  {h:'Correctness (⇐)',t:'If $G$ contains a clique of size $m$, it must contain [[exactly one vertex from each clause]] because there are no intra-clause edges. No selected literals contradict each other, so they can all be [[assigned true]], satisfying $φ$.',w:'Read the assignment back from the triangle: y = 1 and x = 1. A variable that is not in the triangle (here z) can be anything.'},
   {h:'Time complexity',t:'There are $3m$ vertices and [[$O(m^2)$]] possible edges. Construction takes $O(m^2)$ time, which is polynomial.',w:'Check every pair of vertices once.'}],
   pre:'Therefore, $φ ∈ 3SAT ⟺ ⟨G, m⟩ ∈ CLIQUE$.',box:'$3SAT ≤_p CLIQUE$',rem:'Literal = vertex. Compatible = edge. k = m',one:'Vertex per literal, edge if different clause and not $x$/$¬x$, $k = m$.'},
- npc('CLIQUE',['A set of [[$k$ distinct vertices]], of polynomial size.','The clique itself is the certificate.'],['Check that all $k$ vertices belong to $G$, are [[distinct]], and [[every pair]] is connected by an edge. Accept iff all checks pass.','A clique means every pair is joined, so test every pair.'],['Checking all pairs requires [[$k(k−1)/2 = O(k^2)$]] adjacency checks, which is polynomial.','The slide writes this as "k choose 2".'],'3SAT','clqnpc','16')],
- traps:['k = <b>m, the number of clauses</b>. Not n, the number of variables.','The same variable in different clauses makes <b>different vertices</b>.','Edges mean "compatible", not "true".','Write both directions, ⇒ and ⇐.'],
+ npc('CLIQUE',['A set of [[$k$ distinct vertices]], of polynomial size.','The clique itself is the certificate.'],['Check that all $k$ vertices belong to $G$, are [[distinct]], and [[every pair]] is connected by an edge. Accept iff all checks pass.','A clique means every pair is joined, so test every pair.'],['Checking all pairs requires [[$k(k−1)/2 = O(k^2)$]] adjacency checks, which is polynomial.','k vertices make k(k−1)/2 pairs. Your slide writes the same number as "k choose 2".'],'3SAT','clqnpc','16')],
+ traps:['k = <b>m, the number of clauses</b>. Not n, the number of variables.','The same variable in different clauses makes <b>different vertices</b>.','Edges mean "compatible", not "true".','Write both directions, ⇒ and ⇐.','To prove CLIQUE is hard, reduce <b>from 3SAT to CLIQUE</b>: known hard problem first. The other direction would prove nothing about hardness.'],
  qs:[
  ["Why are there no edges inside a clause's cluster?",'It forces the clique to take at most one vertex per clause. A clique of size $m$ must then take exactly one from each of the $m$ clauses.'],
  ['Why "not negations" between clusters?','$x$ and $¬x$ can never both be true. With no edge between them, a clique can never pick a contradiction.'],
@@ -183,6 +187,7 @@ p28:{title:'CLIQUE to VERTEX-COVER',short:'CLIQUE ≤ₚ VERTEX-COVER',link:'too
  ['Why does the complement work?','Every pair in the clique $S$ is an edge of $G$, so no pair in $S$ is an edge of $~G$. So every edge of $~G$ has an endpoint outside $S$, and $V \\ S$ is a vertex cover.'],
  ['How long does the reduction take?','$O(n^2)$ to go through all pairs and build $~G$, plus $O(1)$ to compute $n − k$. Polynomial.'],
  ['Is there also a reduction from VERTEX-COVER to CLIQUE?','Yes, the same trick: $f(⟨G, m⟩) = ⟨~G, n − m⟩$. The two problems are polynomial-time equivalent.'],
+ ['How do I check an answer quickly on a small graph?','Pick the clique $S$ in $G$ and check that <b>every pair</b> in $S$ has an edge. Then draw $~G$ and check that every edge touches $V \\ S$. Example on the whiteboard above: $S = \\{A, B, C\\}$ and the cover is $\\{D, E\\}$.','Do not learn the graph in the link\'s animation. It has no clique of size 3, so its cover {C, E, F} misses the edge between B and D.'],
  ['What is the chain so far?','$3SAT ≤_p CLIQUE ≤_p VERTEX-COVER$. All three are NP-complete. Reductions continue from there to HAMPATH, SUBSET-SUM and others.']]},
 
 p29:{title:'3SAT to SUBSET-SUM',short:'3SAT ≤ₚ SUBSET-SUM',link:'tools/p29-subset-sum.html',code:'P29',
@@ -216,12 +221,14 @@ p34:{title:"Savitch's theorem",short:'NSPACE(f) ⊆ SPACE(f²)',link:'tools/p34-
   {h:'Savitch',t:"Apply Savitch's theorem with [[$f(n) = log n$]]. $$NSPACE(log n) ⊆ SPACE((log n)^2)$$",w:'log n is allowed because the theorem needs f(n) ≥ log n.'},
   {h:'Conclusion',t:'Combine the two lines: [[NL equals the left side]].',w:'log² n is just another way to write (log n)².'}],
   box:'$NL ⊆ SPACE(log^2 n)$',rem:'Savitch with f = log n',one:'$NL = NSPACE(log n)$, then Savitch with $f = log n$.'}],
- traps:['The tree has exponentially many nodes, but only <b>one path</b> is in memory.','log t = O(f), because t = 2^O(f).','Storing a list of all visited configurations would need exponential space. The midpoint trick avoids it.','If t is not a power of two, round the halves. It changes nothing.'],
+ traps:['The tree has exponentially many nodes, but only <b>one path</b> is in memory.','log t = O(f), because t = 2<sup>O(f)</sup>.','Storing a list of all visited configurations would need exponential space. The midpoint trick avoids it.','If t is not a power of two, round the halves. It changes nothing.'],
  qs:[
  ["Why doesn't Savitch's theorem prove P = NP?",'It works only for <b>space</b>, because memory can be erased and reused. Time cannot. Both halves must really run for every midpoint, so the running time is exponential, $2^{O(f^2)}$.'],
  ['Where does the f² come from?','$log t = log 2^{O(f)} = O(f)$ levels. Each level stores configurations of $O(f)$ bits. $f × f = f^2$.'],
  ['What is the midpoint M, and how do we "guess" it?','We do not guess. A deterministic loop tries all $2^{O(f)}$ configurations one by one in the same memory slot. If both halves succeed for some $M$, accept. If no $M$ works, reject.'],
  ["Is Savitch's bound tight?",'Open. Nobody knows whether $NSPACE(f) ⊆ SPACE(f^{1.99})$ or even $SPACE(f)$.'],
+ ['Why not just search all configurations with BFS?','BFS must remember the configurations it has visited. There can be $2^{O(f)}$ of them, so it needs <b>exponential space</b>. Midpoint recursion stores only one path.'],
+ ['What is the situation for NL and coNL?','$NL = coNL$ (Immerman and Szelepcsényi). It is a different proof, by counting, not by midpoints. For time, NP vs coNP is still open.'],
  ['Which PSPACE problem shows the same idea?','TQBF. Evaluate the quantifiers depth-first and reuse memory at every level.'],
  ['Worked example: N uses linear space, f(n) = n. How much deterministic space?','Configurations: $2^{O(n)}$. Depth: $log 2^{O(n)} = O(n)$. Each frame: $O(n)$. Total: $O(n^2)$. For $n = 100$ that is roughly 10,000 bits, but it may take an enormous number of steps.']]},
 
@@ -242,7 +249,7 @@ p35:{title:'PSPACE = NPSPACE',short:'PSPACE = NPSPACE',link:'tools/p35-pspace-np
   {h:'Graph',t:'Represent configurations as [[vertices]] and valid transitions as [[directed edges]], [[without storing the entire graph]].',w:'The graph is exponential. We only ever look at one edge at a time.',s:1},
   {h:'CANYIELD',t:'Use [[$CANYIELD(A, B, t)$]] to determine whether the starting configuration reaches an accepting configuration within $t$ steps.',w:'Acceptance became a path question.',s:2},
   {h:'Midpoint recursion',t:'If $t = 1$, accept iff [[$A = B$ or $A → B$]]. Otherwise, enumerate every [[midpoint $M$]] and check $$CANYIELD(A, M, t/2) ∧ CANYIELD(M, B, t/2)$$ Accept if both succeed for some $M$. Otherwise, reject.',w:'Base case and halving in one step.',s:4},
-  {h:'Space',t:'Recursion depth is [[$log t = O(f(n))$]]. Each frame requires $O(f(n))$ space. Sequential calls [[reuse memory]]. $$O(f(n)) × O(f(n)) = O(f(n)^2)$$',w:'Depth × space per frame.',s:7},
+  {h:'Space',t:'Recursion depth is [[$log t = O(f(n))$]]. Each frame requires $O(f(n))$ space. Sequential calls [[reuse memory]]. $$O(f(n)) × O(f(n)) = O(f(n)^2)$$',w:'Depth × space per frame. When the first half finishes, its memory is erased and used again for the second half.',s:7},
   {h:'Polynomial',t:'Since $f(n)$ is polynomial, $f(n)^2$ [[remains polynomial]]. Together with the [[trivial reverse inclusion]], the classes are equal.',w:'Do not forget the reverse inclusion.',s:7}],
   box:'PSPACE = NPSPACE',rem:'Count, graph, CANYIELD, midpoint, space, polynomial',one:"Savitch's proof on the configuration graph, then $f^2$ stays polynomial."}],
  traps:['Write <b>both</b> inclusions. One alone is not equality.','The depth is <b>log t</b>, not log f.','f² is what we can prove. Whether the squaring is really needed is open.'],
@@ -253,11 +260,11 @@ p35:{title:'PSPACE = NPSPACE',short:'PSPACE = NPSPACE',link:'tools/p35-pspace-np
  ['Does Savitch give an efficient algorithm?','No. It tries all midpoints at every level, so it is far too slow in practice. It matters as theory.']]},
 
 m6:{title:'Time vs space, TQBF and Geography',short:'TQBF and Geography',link:'module-6-space-pspace.html',code:'Module 6',
- proofs:[{id:'ts',name:'TIME ⊆ SPACE ⊆ TIME(2ᴼ⁽ᶠ⁾)',ask:'Prove that TIME(f) ⊆ SPACE(f) ⊆ TIME(2^O(f)), assuming f(n) ≥ log n.',slide:'4',scene:'ts',
+ proofs:[{id:'ts',name:'TIME ⊆ SPACE ⊆ TIME(2ᴼ⁽ᶠ⁾)',ask:'Prove that TIME(f) ⊆ SPACE(f) ⊆ TIME(2<sup>O(f)</sup>), assuming f(n) ≥ log n.',slide:'4',scene:'ts',
   idea:'<b>Space</b> counts tape cells. <b>Time</b> counts steps. One step touches one cell, so space is never more than time. And a machine that never repeats a snapshot must stop after at most exponentially many steps.',
   lines:[
   {h:'Time to space',t:'A TM running in $O(f(n))$ time cannot visit more than [[$O(f(n))$ cells]]. Therefore, $$TIME(f(n)) ⊆ SPACE(f(n))$$',w:'One step, at most one new cell.'},
-  {h:'Count configurations',t:'A deterministic TM using $O(f(n))$ space has at most [[$2^{O(f(n))}$]] configurations.',w:'States × head positions × tape contents. The tape contents make it exponential.'},
+  {h:'Count configurations',t:'A deterministic TM using $O(f(n))$ space has at most [[$2^{O(f(n))}$]] configurations.',w:'States × head positions × tape contents. With s cells and 2 symbols there are 2ˢ possible tapes, so it is exponential.'},
   {h:'No repeats',t:'A halting machine [[cannot repeat a configuration]], otherwise it would [[loop forever]].',w:'Same snapshot means same future. So the number of steps is at most the number of snapshots.'},
   {h:'Conclusion',t:'So it halts within [[$2^{O(f(n))}$ steps]], which gives $SPACE(f) ⊆ TIME(2^{O(f)})$.',w:'Join the two halves.'}],
   box:'$TIME(f) ⊆ SPACE(f) ⊆ TIME(2^{O(f)})$',rem:'One step, one cell. No repeated snapshot',one:'One step touches one cell. No configuration repeats, and there are $2^{O(f)}$.'},
@@ -269,7 +276,7 @@ m6:{title:'Time vs space, TQBF and Geography',short:'TQBF and Geography',link:'m
   {h:'Leaves',t:'At each leaf, [[evaluate the Boolean formula]] under the current assignment.',w:'All variables now have values, so just compute. Then pass the results up.'},
   {h:'Depth and frames',t:'The recursion depth is [[$n$]], and each frame stores at most [[$O(n)$]] assignment information. [[Only one path]] is stored at a time.',w:'n variables means n levels.'},
   {h:'Total space',t:'Total space is [[$O(n^2)$]], which is polynomial.',w:'Depth × space per frame again.'}],
-  box:'TQBF ∈ PSPACE',rem:'∃ = OR, ∀ = AND, depth n × O(n) = O(n²)',one:'DFS. ∃ = OR, ∀ = AND. Depth $n$ × $O(n)$ = $O(n^2)$.'},
+  box:'TQBF ∈ PSPACE',tips:['∃ is <b>OR</b>, ∀ is <b>AND</b>. Do not swap them.','The game tree is exponential, but the <b>depth</b> is only n. Depth is what uses space.'],rem:'∃ = OR, ∀ = AND, depth n × O(n) = O(n²)',one:'DFS. ∃ = OR, ∀ = AND. Depth $n$ × $O(n)$ = $O(n^2)$.'},
  {id:'tqh',name:'TQBF is PSPACE-hard',ask:'Prove that TQBF is PSPACE-hard.',slide:'9 and 10',scene:'tqh',
   idea:"Take <b>any</b> language in PSPACE and write \"the machine accepts\" as a quantified formula. It is Savitch's midpoint idea, but ∃ picks the midpoint and ∀ checks both halves.",
   lines:[
@@ -277,8 +284,8 @@ m6:{title:'Time vs space, TQBF and Geography',short:'TQBF and Geography',link:'m
   {h:'Formula',t:'Construct a QBF $φ_i(A, B)$ that is true iff configuration $A$ reaches $B$ within [[$2^i$ steps]].',w:'i is the level. Each level doubles the steps.'},
   {h:'Base case',t:'$φ_0(A, B)$ checks whether [[$A = B$]] or a [[direct transition]] exists.',w:'2⁰ = 1 step.'},
   {h:'Recursive case',t:'[[Existentially]] choose a midpoint $Z$ and [[universally]] verify both halves. $$φ_i(A, B) = ∃Z ∀X, Y [((X = A ∧ Y = Z) ∨ (X = Z ∧ Y = B)) → φ_{i−1}(X, Y)]$$',w:'In words: there is a midpoint Z such that for both pairs (A, Z) and (Z, B), the smaller formula holds. ∀ lets us write the smaller formula only once.'},
-  {h:'Size',t:'Using [[one recursive copy per level]] and [[$O(p(n))$ levels]] gives polynomial size and construction time. The resulting formula is true iff [[$M$ accepts $w$]].',w:'Two copies per level would double each time and become exponential. One copy stays small.'}],
-  pre:'Since $L$ is arbitrary, $L ≤_p TQBF$.',box:'TQBF is PSPACE-hard',rem:'∃ picks the midpoint, ∀ checks both halves with one copy',one:'$φ_i(A, B)$: ∃ midpoint $Z$, ∀ both halves, one copy of $φ_{i−1}$.'},
+  {h:'Size',t:'Using [[one recursive copy per level]] and [[$O(p(n))$ levels]] gives polynomial size and construction time. The resulting formula is true iff [[$M$ accepts $w$]].',w:'For the full formula, A is the start configuration on w, B is the accepting configuration, and i = O(p(n)). Two copies per level would double each time and become exponential. One copy stays small.'}],
+  pre:'Since $L$ is arbitrary, $L ≤_p TQBF$.',box:'TQBF is PSPACE-hard',tips:['PSPACE-complete needs <b>both</b> proofs: TQBF ∈ PSPACE and TQBF is PSPACE-hard.','Say <b>why</b> there is only one copy: two copies would make the formula exponential.'],rem:'∃ picks the midpoint, ∀ checks both halves with one copy',one:'$φ_i(A, B)$: ∃ midpoint $Z$, ∀ both halves, one copy of $φ_{i−1}$.'},
  {id:'geo',name:'Generalized Geography',ask:'Show that Generalized Geography is in PSPACE, and explain why it is PSPACE-complete.',slide:'11',scene:'geo',
   idea:'Two players move one token along the arrows. No vertex twice. If you cannot move, you lose. The question: can Player 1 force a win?',
   lines:[
@@ -286,13 +293,17 @@ m6:{title:'Time vs space, TQBF and Geography',short:'TQBF and Geography',link:'m
   {h:'DFS',t:'Use DFS to recursively explore legal moves. A position is winning if [[at least one move]] leaves the opponent in a [[losing position]].',w:'W = the player to move wins. L = the player to move loses. Dead ends are L. Work backwards.'},
   {h:'Depth and frames',t:'Since vertices cannot be revisited, recursion depth is at most [[$|V|$]]. Each frame can store the visited vertices in [[$O(|V|)$]] space.',w:'Every move uses up one vertex.'},
   {h:'Total space',t:'Total space is [[$O(|V|^2)$]], which is polynomial. So Geography ∈ PSPACE.',w:'Depth × space per frame, for the third time.'},
-  {h:'Hardness idea',t:'[[$TQBF ≤_p Geography$]].',b:["Existential variables correspond to [[Player 1's choices]].","Universal variables correspond to [[Player 2's choices]].",'The graph is constructed so Player 1 wins iff the [[formula is true]].'],w:'Your slides and the link give only this idea, not the full graph.'},
+  {h:'Hardness idea',t:'[[$TQBF ≤_p Geography$]].',b:["Existential variables correspond to [[Player 1's choices]].","Universal variables correspond to [[Player 2's choices]].",'The graph is constructed so Player 1 wins iff the [[formula is true]].'],w:'∃ and ∀ take turns choosing values, just like two players take turns moving. Your slides and the link give only this idea, not the full graph.'},
   {h:'Conclusion',t:'Since TQBF is PSPACE-complete, this reduction gives [[PSPACE-hardness]]. Together with [[membership in PSPACE]], it gives PSPACE-completeness.',w:'Same pattern as NP-complete: in the class + hard.'}],
-  box:'Generalized Geography is PSPACE-complete',rem:'Win = one move to a losing spot. Depth |V| × O(|V|)',one:'DFS, depth $|V|$ × $O(|V|)$. Hard by $TQBF ≤_p Geography$ (∃ = P1, ∀ = P2).'}],
- traps:['∃ is <b>OR</b>, ∀ is <b>AND</b>. Do not swap them.','PSPACE-complete needs both parts: in PSPACE <b>and</b> PSPACE-hard.','The game tree is exponential. The <b>depth</b> is polynomial, and depth is what uses space.'],
+  box:'Generalized Geography is PSPACE-complete',tips:['To find the winner on a graph, start from the <b>dead ends</b> (L) and work backwards.','You win if <b>one</b> move leads to L. You lose if <b>every</b> move leads to W.'],rem:'Win = one move to a losing spot. Depth |V| × O(|V|)',one:'DFS, depth $|V|$ × $O(|V|)$. Hard by $TQBF ≤_p Geography$ (∃ = P1, ∀ = P2).'}],
+ traps:['Say "assume f(n) ≥ log n". The head position on the input already needs log n bits.','Write both halves: TIME ⊆ SPACE, and SPACE ⊆ exponential TIME.'],
  qs:[
+ ['Define SPACE(f(n)) and PSPACE.','$SPACE(f(n))$ = all languages decided by a deterministic TM that uses $O(f(n))$ tape cells. $$PSPACE = ⋃_{k≥1} SPACE(n^k)$$ So PSPACE means polynomial space.'],
+ ['How do I answer "Prove that TQBF is PSPACE-complete"?','Write both proofs from the cards above.<ol><li><b>TQBF ∈ PSPACE:</b> DFS, ∃ = OR, ∀ = AND, depth $n$ × $O(n)$ = $O(n^2)$.</li><li><b>TQBF is PSPACE-hard:</b> any $L ∈ PSPACE$ reduces to TQBF with $φ_i(A, B)$, ∃ midpoint, ∀ both halves.</li><li><b>Conclusion:</b> it is in PSPACE and PSPACE-hard, so it is PSPACE-complete.</li></ol>'],
+ ['True or false? (a) ∃x ∀y (x ∨ y) ∧ (x ∨ ¬y)  (b) ∀x ∃y (x ↔ y)  (c) ∃x ∃y ∀z (x ∨ y ∨ z)  (d) ∀x ∃y (x ∧ y)','<b>(a) True:</b> choose x = 1, then both clauses are true for every y.<br><b>(b) True:</b> for each x, choose y = x.<br><b>(c) True:</b> choose x = 1.<br><b>(d) False:</b> when x = 0, no y makes x ∧ y true.<br>Read from left to right. ∃ needs one value that works. ∀ must work for both values.'],
+ ['Which problems are PSPACE-complete?','TQBF and Generalized Geography are the two to know. The link also lists generalized chess and Go. They are <b>games</b>: "can the first player always win?"','Be careful with chess and Go. The P48 link calls generalized chess EXPTIME-complete. It depends on the rules (how long a game may last). In the exam, TQBF and Geography are the safe examples.'],
  ['Show that {0ᵏ : k is a power of 2} ∈ SPACE(log n).','<ol><li>Count the zeros in a binary counter: $O(log n)$ bits. Reject if the count is 0 or another symbol appears.</li><li>While the counter is even, divide it by 2.</li><li>If it ends at 1, accept. If it is an odd number above 1, reject.</li></ol>Only one counter is stored, so the space is $O(log n)$.'],
- ['Show that A_DFA ∈ L (log space).','<ol><li>Store only the current state ($log |Q|$ bits) and the position in $w$ ($log n$ bits).</li><li>Read one symbol, look up the transition on the read-only input, update the state. Repeat.</li><li>At the end of $w$, accept iff the state is accepting.</li></ol>Total: $O(log n)$ space.'],
+ ['Show that A<sub>DFA</sub> ∈ L (log space).','<ol><li>Store only the current state ($log |Q|$ bits) and the position in $w$ ($log n$ bits).</li><li>Read one symbol, look up the transition on the read-only input, update the state. Repeat.</li><li>At the end of $w$, accept iff the state is accepting.</li></ol>Total: $O(log n)$ space.'],
  ['Show that PATH ∈ NL.','<ol><li>Store the current vertex (start at $s$) and a step counter: $O(log n)$ bits each.</li><li>At each step, nondeterministically guess a neighbour and move there.</li><li>Accept if you reach $t$ within $n$ steps. Otherwise, reject.</li></ol>A path exists iff some sequence of guesses reaches $t$.'],
  ['Show that PSPACE is closed under union, complement and star.','<b>Complement:</b> run the decider and flip accept/reject.<br><b>Union:</b> run decider 1, erase, run decider 2. Accept if either accepts.<br><b>Star:</b> guess where to split $w$ into pieces and check each piece with the decider, reusing the space. This is NPSPACE, which equals PSPACE by Savitch.'],
  ['The cat and mouse game: show it is PSPACE-complete.','The outline on the link: <b>in PSPACE</b> because the game tree has polynomial depth, so search it recursively in polynomial space. <b>PSPACE-hard</b> by reducing from Generalized Geography, coding its moves as cat and mouse positions.','Be careful with this one. If the players may return to old vertices, there are only about 2n² positions (cat, mouse, whose turn), and the game can be solved in polynomial time. Hardness needs an extra rule, like "no vertex twice". Ask your professor which version is meant.']]},
@@ -305,15 +316,18 @@ p45:{title:'Space hierarchy theorem',short:'SPACE(f) ⊊ SPACE(f log f)',link:'t
   {h:'List',t:'[[Enumerate]] all Turing machines $M_1, M_2, …$',w:'Each row is one machine. Each column is one input.'},
   {h:'Flip',t:'Construct $D$ on input [[$w = ⟨M⟩10^m$]] of length $n$. Mark [[$f(n) log f(n)$ cells]] and simulate $M(w)$. [[Flip its answer]]. Reject if it exceeds the space limit or [[$2^{f(n) log f(n)}$ steps]].',w:'D walks down the diagonal and writes the opposite. The 10ᵐ is padding that makes the input long.'},
   {h:'Cost',t:'Both the simulation and the [[step counter]] use $O(f(n) log f(n))$ space. Thus, $$L(D) ∈ SPACE(f(n) log f(n))$$',w:'To count up to 2ˢ you need only s bits.'},
-  {h:'Clash',t:'Assume some [[$M_k$ decides $L(D)$]] using $O(f(n))$ space. Choose sufficiently [[large padding $m$]] so both simulation limits suffice. If $M_k(w) = b$, then [[$D(w) = 1 − b$]]. Since both decide the same language, [[$b = 1 − b$]], a contradiction.',w:'Same machine, same input, opposite answers. Impossible for a bit.'},
+  {h:'Clash',t:'Assume some [[$M_k$ decides $L(D)$]] using $O(f(n))$ space. Choose sufficiently [[large padding $m$]] so both simulation limits suffice. If $M_k(w) = b$, then [[$D(w) = 1 − b$]]. Since both decide the same language, [[$b = 1 − b$]], a contradiction.',w:'Same machine, same input, opposite answers. Impossible for a bit. We need long padding because $M_k$ may use c · f(n) cells, and f(n) log f(n) beats that only when n is big.'},
   {h:'Conclude',t:'Therefore, [[$L(D) ∉ SPACE(f(n))$]], proving strict containment.',w:'L(D) is inside the big class and outside the small one.'}],
   box:'$SPACE(f(n)) ⊊ SPACE(f(n) log f(n))$',rem:'List, flip, cost, clash, conclude',one:'$D$ flips $M(w)$ in $f log f$ cells. If $M_k$ decides $L(D)$, then $b = 1 − b$.'}],
- traps:['State the condition: f is <b>space-constructible</b> and f(n) ≥ log n.','Do not forget the <b>step limit</b>. Without it D could loop forever.','Mention the <b>padding</b> 10ᵐ. It makes sure D has enough room for M_k.','This does <b>not</b> prove P ≠ NP.'],
+ traps:['State the condition: f is <b>space-constructible</b> and f(n) ≥ log n.','Do not forget the <b>step limit</b>. Without it D could loop forever.','Mention the <b>padding</b> 10ᵐ. It makes sure D has enough room for M<sub>k</sub>.','This does <b>not</b> prove P ≠ NP.'],
  qs:[
  ['Why must f be space-constructible?','$D$ must compute $f(n)$ itself, in $O(f(n))$ space, to mark its cells and know when to stop. Normal functions such as $log n$, $n$, $n^2$ and $2^n$ all qualify.'],
  ['Is the f · log f gap necessary?','No. Space simulation costs only a constant factor. The full theorem: some language is decidable in $O(f)$ space but not in $o(f)$ space. So $SPACE(g) ⊊ SPACE(f)$ whenever $g = o(f)$.'],
  ["Why doesn't this prove P ⊊ NP?",'The theorem compares <b>amounts</b> of the same resource. P and NP both use polynomial time. They differ in determinism, not in amount.'],
  ['State the time hierarchy theorem and sketch its proof.','If $t(n) ≥ n log n$ is time-constructible, some language is decidable in $O(t)$ time but not in $o(t / log t)$ time. Proof: $D$ simulates $M$ on $⟨M⟩10^m$ for about $t / log t$ steps and flips the answer. The log pays for the step counter.'],
+ ['Show that SPACE(n) ⊊ SPACE(n²).','<ol><li>$f(n) = n$ is space-constructible and $n ≥ log n$.</li><li>By the theorem, $SPACE(n) ⊊ SPACE(n log n)$.</li><li>$n log n ≤ n^2$, so $SPACE(n log n) ⊆ SPACE(n^2)$.</li></ol>So $SPACE(n) ⊊ SPACE(n^2)$.'],
+ ['Show that P ⊊ EXPSPACE and NP ⊊ EXPSPACE.','<ol><li>$P ⊆ NP ⊆ PSPACE$.</li><li>Every $n^k$ is $o(2^n)$, so by the full space hierarchy theorem some language is in $SPACE(2^n)$ but in no $SPACE(n^k)$. So $PSPACE ⊊ EXPSPACE$.</li><li>So P and NP are also strictly inside EXPSPACE.</li></ol>'],
+ ['What could go wrong if f is not constructible?','$D$ could not compute its own limit. There is even a "gap theorem": for some strange computable $f$, $TIME(f) = TIME(2^f)$, so much more time gives nothing new. The condition in the theorem rules such functions out.'],
  ['Use it to prove NL ⊊ PSPACE.',"<ol><li>By Savitch, $NL ⊆ SPACE(log^2 n)$.</li><li>By the space hierarchy theorem, $SPACE(log^2 n) ⊊ SPACE(n)$.</li><li>And $SPACE(n) ⊆ PSPACE$.</li></ol>So $NL ⊊ PSPACE$. Since $L ⊆ NL$, also $L ⊊ PSPACE$."]]},
 
 p46:{title:'Time hierarchy theorem',short:'TIME(o(f / log f)) ⊊ TIME(f)',link:'tools/p46-time-hierarchy.html',code:'P46',
@@ -324,13 +338,15 @@ p46:{title:'Time hierarchy theorem',short:'TIME(o(f / log f)) ⊊ TIME(f)',link:
   {h:'List',t:'[[Enumerate]] all Turing machines $M_1, M_2, …$',w:'Exactly the same first line as space.'},
   {h:'Flip',t:'Construct $D$ on input [[$w = ⟨M⟩10^m$]] of length $n$. Simulate $M(w)$ for approximately [[$f(n) / log f(n)$ steps]]. [[Flip its answer]] if it halts, otherwise [[reject]].',w:'D stops the simulation when its step budget is used up.'},
   {h:'Cost',t:'Each simulated step has [[$O(log f(n))$ overhead]], including the step counter. Thus, $$O((f(n) / log f(n)) · log f(n)) = O(f(n))$$ Therefore, [[$L(D) ∈ TIME(f(n))$]].',w:'The log cancels. That is why D simulates only f / log f steps.'},
-  {h:'Clash',t:'Assume some [[$M_k$ decides $L(D)$]] in $o(f(n) / log f(n))$ time. Choose sufficiently [[large padding $m$]] so $M_k$ finishes within the budget. If $M_k(w) = b$, then [[$D(w) = 1 − b$]]. Since both decide the same language, [[$b = 1 − b$]], a contradiction.',w:'Word for word like space. Only the bound is different.'},
+  {h:'Clash',t:'Assume some [[$M_k$ decides $L(D)$]] in $o(f(n) / log f(n))$ time. Choose sufficiently [[large padding $m$]] so $M_k$ finishes within the budget. If $M_k(w) = b$, then [[$D(w) = 1 − b$]]. Since both decide the same language, [[$b = 1 − b$]], a contradiction.',w:'The same contradiction as space: same machine, same input, opposite answers. Long padding makes sure $M_k$ finishes before the clock stops it.'},
   {h:'Conclude',t:'Therefore, [[$L(D) ∉ TIME(o(f(n) / log f(n)))$]], proving strict containment.',w:'In the big class, not in the small one.'}],
   box:'$TIME(o(f(n) / log f(n))) ⊊ TIME(f(n))$',rem:'Same five steps as space. The clock costs log f',one:'$D$ simulates $f / log f$ steps × $log f$ each = $O(f)$, and flips. $b = 1 − b$.'}],
  traps:['Condition: f is <b>time-constructible</b> and f(n) ≥ <b>n log n</b> (for space it is log n).','The small class has a little-o: <b>o(f / log f)</b>.','It compares the same kind of machine, so it says nothing about P vs NP.'],
  qs:[
  ['Why is a log f factor lost?','$D$ must count the simulated steps. The counter has about $log f(n)$ bits, and updating it can cost $log f(n)$ for each step. So $D$ can simulate only about $f / log f$ steps.'],
  ['Why "time-constructible"?','$D$ must compute $f(n)$ within $O(f(n))$ time, so it knows when to stop without breaking its own budget.'],
+ ['Show that TIME(n) ⊊ TIME(n²).','<ol><li>$f(n) = n^2$ is time-constructible and $n^2 ≥ n log n$.</li><li>$f / log f = n^2 / (2 log n)$, and $n = o(n^2 / log n)$ because $(log n) / n → 0$.</li><li>By the time hierarchy theorem, $TIME(n) ⊊ TIME(n^2)$.</li></ol>'],
+ ['What is different between the space and time hierarchy theorems?','<b>Same:</b> list, flip, cost, clash, conclude.<br><b>Condition:</b> space needs $f(n) ≥ log n$, time needs $f(n) ≥ n log n$.<br><b>Limit:</b> space marks cells and also stops after too many steps. Time uses a clock.<br><b>Gap:</b> the clock costs a factor $log f$ in time. Space has only a constant cost.'],
  ['Does this prove P ⊊ NP?','No. It compares two time bounds for the same deterministic model. P vs NP is about determinism against nondeterminism. $P ⊊ EXPTIME$ is proven. $P ⊊ NP$ is open.'],
  ['Is there a space hierarchy theorem?','Yes, and it is tighter, because space simulation has no log overhead. It gives $L ⊊ PSPACE$ and $NL ⊊ PSPACE$.']]},
 
@@ -352,6 +368,66 @@ p48:{title:'P is strictly inside EXPTIME',short:'P ⊊ EXPTIME',link:'tools/p48-
  ['What follows from P ⊊ EXPTIME and P ⊆ NP ⊆ PSPACE ⊆ EXPTIME?','The two ends are different, so <b>at least one</b> step in the chain must be strict: $P ⊊ NP$, or $NP ⊊ PSPACE$, or $PSPACE ⊊ EXPTIME$. Nobody knows which.'],
  ['Why are EXPTIME-complete problems not in P?','If one were in P, every EXPTIME problem would reduce to it, giving P = EXPTIME. That contradicts this theorem.']]}
 };
+
+const GUIDE=[
+ ['Show that X ∈ NP','Give a <b>certificate</b> and a <b>verifier</b>. Then correctness and time.','np'],
+ ['Show that A ≤ₚ B','<b>Build</b> B from A. Prove ⇒ and ⇐. Then time.','red'],
+ ['Show that X is NP-complete','<b>Two parts:</b> X ∈ NP, and a reduction <b>from</b> a known NP-complete problem <b>to</b> X.','clqnpc'],
+ ['Show that X ∈ PSPACE','Recursive search. <b>Depth × space per frame</b> is polynomial.','tq'],
+ ['Show that X is PSPACE-complete','<b>Two parts:</b> X ∈ PSPACE, and every PSPACE problem (or TQBF) reduces to X.','tqh'],
+ ['Show that two classes are equal','Prove ⊆ and then prove ⊇.','psp'],
+ ['Show that A ⊊ B','A ⊆ B, <b>and</b> one language in B that is not in A. Use a hierarchy theorem.','pex']];
+const BASICS=[
+ ['🔣 Symbols',[
+  ['∈ and ∉','"is in" and "is not in". SAT ∈ NP means SAT is in the class NP.'],
+  ['⊆','"is inside, maybe equal". Everything in the left one is also in the right one.'],
+  ['⊊','"is <b>strictly</b> inside". Inside, and <b>not</b> equal.'],
+  ['⇒ , ⇐ , ⟺ (iff)','"if … then", the other direction, and "both directions".'],
+  ['∃ and ∀','"there exists" (at least one) and "for all" (every one).'],
+  ['∧ , ∨ , ¬','and, or, not.'],
+  ['⟨G, k⟩','the input written as one string: the graph G together with the number k.'],
+  ['V ∖ S','all vertices of V that are <b>not</b> in S.'],
+  ['O( ) and o( )','Big-O: grows <b>at most</b> this fast. Little-o: grows <b>strictly slower</b>. n = o(n²).'],
+  ['≤ₚ','$A ≤_p B$: A can be turned into B in polynomial time. So B is <b>at least as hard</b> as A.'],
+  ['⋃','union: put all of them together.']]],
+ ['💬 Words',[
+  ['Language','a set of strings. Think of it as a yes/no problem: the strings with answer yes.'],
+  ['Turing machine (TM)','a simple computer: a tape of cells, a head that reads and writes, and states.'],
+  ['Decide','always stop, and answer yes or no correctly.'],
+  ['Deterministic','one possible next step every time. No choices.'],
+  ['Nondeterministic','may have several next steps. It accepts if <b>at least one</b> path of choices accepts.'],
+  ['Input size','how many symbols it takes to <b>write</b> the input. The number n has size about log n.'],
+  ['Polynomial and exponential','$n^2$ or $n^5$ is polynomial (fine). $2^n$ is exponential (explodes).'],
+  ['Literal, clause, 3CNF','Literal: $x$ or $¬x$. Clause: literals joined by ∨. 3CNF: clauses of 3 literals joined by ∧.'],
+  ['Certificate','the short proof of a yes answer that somebody hands you.'],
+  ['Verifier','a machine that checks (input, certificate) in polynomial time.'],
+  ['Configuration','one snapshot of a machine: its state, head position and tape.'],
+  ['Recursion depth and frame','Depth: how many calls are open at once. Frame: what each open call must remember.'],
+  ['Constructible','the machine can compute its own limit $f(n)$ without using more than that limit.'],
+  ['Padding','extra symbols ($10^m$) that only make the input longer.'],
+  ['Diagonalization','build something that differs from item 1 at place 1, from item 2 at place 2, and so on. So it is not on the list.']]],
+ ['🏛️ Classes (learn these definitions)',[
+  ['P','problems <b>solved</b> in polynomial time by a deterministic TM. $P = ⋃_k TIME(n^k)$'],
+  ['NP','problems whose yes answers can be <b>checked</b> in polynomial time with a short certificate. The same as: solved in polynomial time by a nondeterministic TM.'],
+  ['coNP','problems whose <b>no</b> answers have a short certificate. Example: UNSAT.'],
+  ['NP-hard','<b>every</b> problem in NP reduces to it.'],
+  ['NP-complete','in NP <b>and</b> NP-hard. You may quote that 3SAT is NP-complete (it comes from the Cook–Levin theorem).'],
+  ['L and NL','log space: $L = SPACE(log n)$ and $NL = NSPACE(log n)$. The input tape is read-only and does not count.'],
+  ['PSPACE','solved in polynomial space. $PSPACE = ⋃_k SPACE(n^k)$'],
+  ['NPSPACE','the same with a nondeterministic TM. Equal to PSPACE by Savitch.'],
+  ['PSPACE-complete','in PSPACE <b>and</b> every PSPACE problem reduces to it. Example: TQBF.'],
+  ['EXPTIME','solved in exponential time. $EXPTIME = ⋃_k TIME(2^{n^k})$'],
+  ['EXPSPACE','solved in exponential space. $EXPSPACE = ⋃_k SPACE(2^{n^k})$']]],
+ ['🧩 Problems',[
+  ['SAT and 3SAT','Can the variables be set so that the formula is true? 3SAT: every clause has 3 literals.'],
+  ['COMPOSITES','Is the number n composite (not prime)?'],
+  ['HAMPATH','Is there a path from s to t that visits every vertex exactly once?'],
+  ['CLIQUE','Are there k vertices that are all connected to each other?'],
+  ['VERTEX-COVER','Are there at most k vertices that touch every edge?'],
+  ['SUBSET-SUM','Can some of the numbers add up to exactly t?'],
+  ['PATH','Is there any path from s to t? Easy: it is in P, and in NL.'],
+  ['TQBF','Is a formula with ∃ and ∀ in front true?'],
+  ['Generalized Geography','Can Player 1 always win the game of moving along arrows with no vertex twice?']]]];
 // Pictures. 440 x 320. Attributes on/hot/sel/bad/mv hold step ranges such as "2-", "3", "1-2,5".
 const at=(o={})=>{let s='';for(const k of ['on','hot','sel','bad','mv'])if(o[k]!=null)s+=` data-${k}="${o[k]}"`;const st=[];if(o.d)st.push(`--d:${o.d}s`);if(o.x!=null)st.push(`--x:${o.x}px;--y:${o.y}px`);if(st.length)s+=` style="${st.join(';')}"`;return s+` class="${o.c||''}"`};
 const Tx=(x,y,s,o={})=>`<text x="${x}" y="${y}" text-anchor="${o.a||'middle'}" font-size="${o.z||15}"${at(o)}>${s}</text>`;
@@ -529,7 +605,7 @@ const KEY='bcs402-v1';let st={done:{},q:{}};try{st={...st,...JSON.parse(localSto
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}};
 const ALL=GROUPS.flatMap(g=>g.topics.flatMap(t=>T[t].proofs.map(p=>({g,t,p})))),P=id=>ALL.find(x=>x.p.id==id).p;
 const shuf=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
-const TABS=[['start','🏠 Start'],...GROUPS.map(g=>[g.id,g.ic+' '+g.tab]),['memory','🧠 Memory Tricks'],['cards','🃏 Flashcards'],['quiz','✅ Quiz']];
+const TABS=[['start','🏠 Start'],['basics','📖 Basics'],...GROUPS.map(g=>[g.id,g.ic+' '+g.tab]),['memory','🧠 Memory Tricks'],['cards','🃏 Flashcards'],['quiz','✅ Quiz']];
 $('#tabs').innerHTML=TABS.map(([k,n])=>`<button class="tab" role="tab" id="t-${k}" data-k="${k}">${n}</button>`).join('');
 $('#tabs').onclick=e=>{const b=e.target.closest('.tab');if(b)location.hash=b.dataset.k};
 const count=()=>{$('#cnt').textContent=ALL.filter(x=>st.done[x.p.id]).length};
@@ -547,22 +623,22 @@ function show(id,i){const p=P(id),c=$('#'+id),l=p.lines[i-1];c.dataset.i=i;paint
  $$('.dots i',c).forEach((d,j)=>d.classList.toggle('on',j==i));$$('.ls>li',c).forEach((d,j)=>d.classList.toggle('now',j==i-1));$('[data-a=back]',c).disabled=!i;$('[data-a=next]',c).disabled=i==p.lines.length}
 function run(id){const c=$('#'+id),N=P(id).lines.length;plays[id]=setTimeout(()=>{if(!$('#'+id))return;const i=+c.dataset.i;if(i>=N)return halt(id);show(id,i+1);run(id)},+c.dataset.i?2600+$('.cap',c).textContent.length*45:500)}
 /* ---- the exam answer, four ways ---- */
-const MODES=['Show all','Hide key words','Headings only','Blank page'];
+const MODES=['Show all','💡 Explain','Hide key words','Headings only','Blank page'];
 const item=(l,i,h)=>`<li><span class="n">${i+1}</span><div>${h}</div></li>`;
 function answer(el,p,m,done){const li=f=>`<ol class="ls">${p.lines.map(f).join('')}</ol>`;
- if(m==0)el.innerHTML=top3(p)+(p.how?`<p class="how">${p.how}:</p>`:'')+li((l,i)=>item(l,i,`<b>${l.h}:</b> ${body(l)}`))+end(p);
- if(m==1)el.innerHTML=top3(p)+`<p class="how">Say the missing words, then tap to check.</p>`+li((l,i)=>item(l,i,`<b>${l.h}:</b> ${body(l,'blank')}`))+end(p);
- if(m==2)el.innerHTML=top3(p)+li((l,i)=>item(l,i,`<b>${l.h}:</b><button class="tap" data-line="${i}">Say this line, then tap to check</button>`))+end(p);
- if(m==3){el.innerHTML=`<p class="ask">${p.ask}</p><div class="paper"><span>Write it on real paper: ${p.lines.length} lines and a final box.</span></div><button class="btn v" data-chk>Check my answer</button>`;
+ if(m<2)el.innerHTML=top3(p)+(p.how?`<p class="how">${p.how}:</p>`:'')+li((l,i)=>item(l,i,`<b>${l.h}:</b> ${body(l)}${m?`<p class="pl">💡 ${math(l.w)}</p>`:''}`))+end(p);
+ if(m==2)el.innerHTML=top3(p)+`<p class="how">Say the missing words, then tap to check.</p>`+li((l,i)=>item(l,i,`<b>${l.h}:</b> ${body(l,'blank')}`))+end(p);
+ if(m==3)el.innerHTML=top3(p)+li((l,i)=>item(l,i,`<b>${l.h}:</b><button class="tap" data-line="${i}">Say this line, then tap to check</button>`))+end(p);
+ if(m==4){el.innerHTML=`<p class="ask">${p.ask}</p><div class="paper"><span>Write it on real paper: ${p.lines.length} lines and a final box.</span></div><button class="btn v" data-chk>Check my answer</button>`;
   $('[data-chk]',el).onclick=()=>{el.innerHTML=top3(p)+`<p class="how">Tick every line you wrote.</p><ol class="ls">${p.lines.map((l,i)=>`<li><button class="tick" aria-pressed="false" aria-label="I wrote line ${i+1}">✓</button><div><b>${l.h}:</b> ${body(l)}</div></li>`).join('')}</ol>${end(p)}<p class="msg" role="status"></p><div class="acts"><button class="btn v" data-fin>Done</button><button class="btn" data-again>Try again</button></div>`;
-   $$('.tick',el).forEach(b=>b.onclick=()=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!='true'));$('[data-again]',el).onclick=()=>answer(el,p,3,done);
+   $$('.tick',el).forEach(b=>b.onclick=()=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!='true'));$('[data-again]',el).onclick=()=>answer(el,p,4,done);
    $('[data-fin]',el).onclick=()=>{const t=$$('.tick',el),n=t.filter(b=>b.getAttribute('aria-pressed')=='true').length;if(n==t.length)mark(p.id,1);if(done)return done(n==t.length);$('.msg',el).textContent=n==t.length?'🎉 All lines! Marked as learned.':`${n} of ${t.length} lines. Read the missing ones aloud and try again.`}}}}
 const reveal=e=>{const b=e.target.closest('.blank');if(b){b.outerHTML=`<span class="k">${b.firstElementChild.innerHTML}</span>`;return}const t=e.target.closest('[data-line]');if(t){const p=P(t.closest('.topic').id);t.outerHTML=`<div>${body(p.lines[t.dataset.line])}</div>`}};
 /* ---- pages ---- */
 function start(){const part=g=>{const a=ALL.filter(x=>x.g==g);return `${a.filter(x=>st.done[x.p.id]).length} of ${a.length} learned`};
  app.innerHTML=`<section class="hero"><h1>Learn it like a lesson, not like a slide deck 👩‍🏫</h1><p>All 12 topics use only <b>4 kinds of proof</b>. Each topic is one card with a story on a <b>whiteboard</b> 🟨, the <b class="g">exact answer to write</b> ✍️, a <b class="y">memory hook</b> and <b class="p">exam tips</b>.</p></section>
- <div class="cards">${GROUPS.map(g=>`<a class="card" href="#${g.id}"><div class="ic">${g.ic}</div><b>${g.name}</b><span>${g.what}</span><em>${part(g)}</em></a>`).join('')}<a class="card" href="#memory"><div class="ic">🧠</div><b>Memory Tricks</b><span>Every proof in one line. Your last look before the exam.</span></a><a class="card" href="#cards"><div class="ic">🃏</div><b>Flashcards</b><span>All the questions from the links. Flip to see the answer.</span></a><a class="card" href="#quiz"><div class="ic">✅</div><b>Quiz</b><span>Which line comes next?</span></a><a class="card" href="#mock"><div class="ic">📝</div><b>Mock exam</b><span>3 proofs and 5 questions, like the real thing.</span></a></div>
- <section class="plan"><h2>For each card, do this</h2><ol><li><b>1. Watch</b>Play the story on the whiteboard.</li><li><b>2. Read</b>Read the exam answer once, aloud.</li><li><b>3. Hide</b>Hide the key words and fill them in.</li><li><b>4. Write</b>Blank page, on real paper.</li></ol></section>`}
+ <div class="cards"><a class="card wide" href="#basics"><div class="ic">📖</div><div><b>Start with the Basics</b><span>Every symbol, word and class in plain English, and how to know which proof to write.</span></div></a>${GROUPS.map(g=>`<a class="card" href="#${g.id}"><div class="ic">${g.ic}</div><b>${g.name}</b><span>${g.what}</span><em>${part(g)}</em></a>`).join('')}<a class="card" href="#memory"><div class="ic">🧠</div><b>Memory Tricks</b><span>Every proof in one line. Your last look before the exam.</span></a><a class="card" href="#cards"><div class="ic">🃏</div><b>Flashcards</b><span>All the questions from the links. Flip to see the answer.</span></a><a class="card" href="#quiz"><div class="ic">✅</div><b>Quiz</b><span>Which line comes next?</span></a><a class="card" href="#mock"><div class="ic">📝</div><b>Mock exam</b><span>3 proofs and 5 questions, like the real thing.</span></a></div>
+ <section class="plan"><h2>For each card, do this</h2><ol><li><b>1. Watch</b>Play the story on the whiteboard.</li><li><b>2. Read</b>Read the answer with 💡 Explain on.</li><li><b>3. Hide</b>Hide the key words and fill them in.</li><li><b>4. Write</b>Blank page, on real paper.</li></ol></section>`}
 function chapter(g){let n=0;const num={};g.topics.forEach((t,a)=>T[t].proofs.forEach((p,b)=>num[p.id]=`${a+1}.${b+1}`));
  app.innerHTML=`<div class="layout"><aside class="side" aria-label="Topics">${g.topics.map((t,a)=>`<h4>${a+1}. ${T[t].title}</h4>${T[t].proofs.map(p=>`<a href="#${p.id}" class="${st.done[p.id]?'done':''}"><i class="dot"></i>${p.name}</a>`).join('')}<a href="#q-${t}">❓ Questions</a>`).join('')}</aside>
  <div class="content"><h1 class="pt">${g.ic} ${g.name}</h1><p class="ps">Big idea: ${g.big}</p>
@@ -571,9 +647,9 @@ function chapter(g){let n=0;const num={};g.topics.forEach((t,a)=>T[t].proofs.for
  <div class="bw"><div class="board"><svg viewBox="0 0 440 320" role="img" aria-label="Drawing for ${p.name}">${S[p.scene](...(p.arg||[]))}</svg><div><div class="cap" aria-live="polite"></div><div class="ctl"><button class="btn" data-a="back">◀ Back</button><button class="btn f" data-a="play">▶ Play the story</button><button class="btn" data-a="next">Next ▶</button></div><div class="dots">${[0,...p.lines].map(()=>'<i></i>').join('')}</div></div></div></div>
  <div class="ex"><div class="exh"><span class="lbl">✍️ Write this in the exam</span><div class="seg" role="group" aria-label="Practise this answer">${MODES.map((x,i)=>`<button data-m="${i}" aria-pressed="${!i}">${x}</button>`).join('')}</div></div><div class="an"></div></div>
  <div class="hook"><span class="lbl">🧠 Memory hook</span><p>${p.rem}</p></div>
- ${b?'':`<div class="tip"><span class="lbl">🎯 Exam tips</span><ul>${T[t].traps.map(x=>`<li>${x.replace('1 < d < n','1 &lt; d &lt; n')}</li>`).join('')}</ul></div>`}
+ ${!p.tips&&b?'':`<div class="tip"><span class="lbl">🎯 Exam tips</span><ul>${(p.tips||T[t].traps).map(x=>`<li>${x.replace('1 < d < n','1 &lt; d &lt; n')}</li>`).join('')}</ul></div>`}
  <div class="mark"><button data-mark="${p.id}" class="${st.done[p.id]?'on':''}">${st.done[p.id]?'✓ Learned':'Mark as learned'}</button></div></article>`).join('')+
- `<article class="topic qs" id="q-${t}"><div class="th"><span class="no">?</span><h2>Questions: ${T[t].title}</h2><a class="sl" href="${BASE+T[t].link}">${T[t].code} link</a></div><p class="how">These are in the link but not in your slides. Answer first, then tap.</p>${T[t].qs.map(q=>`<details><summary>${q[0]}</summary><div>${ansOf(q)}</div></details>`).join('')}</article>`).join('')}</div></div>`;
+ `<article class="topic qs" id="q-${t}"><div class="th"><span class="no">?</span><h2>Questions: ${T[t].title}</h2><a class="sl" href="${BASE+T[t].link}">${T[t].code} link</a></div><p class="how">These go further than your slides. Answer first, then tap.</p>${T[t].qs.map(q=>`<details><summary>${q[0]}</summary><div>${ansOf(q)}</div></details>`).join('')}</article>`).join('')}</div></div>`;
  $$('.topic[data-i]').forEach(c=>{const p=P(c.id);answer($('.an',c),p,0);show(c.id,0)});
  const L=$('.layout');L.onclick=e=>{reveal(e);const b=e.target.closest('button');if(!b)return;const c=b.closest('.topic'),id=c?.id;
   if(b.dataset.a){const on=plays[id];Object.keys(plays).forEach(halt);const i=+c.dataset.i,N=P(id).lines.length;if(b.dataset.a=='next')show(id,Math.min(N,i+1));if(b.dataset.a=='back')show(id,Math.max(0,i-1));if(b.dataset.a=='play'&&!on){if(i>=N)show(id,0);b.textContent='⏸ Pause';run(id)}}
@@ -581,15 +657,16 @@ function chapter(g){let n=0;const num={};g.topics.forEach((t,a)=>T[t].proofs.for
   if(b.dataset.mark)mark(id,!st.done[id])};
  L.onkeydown=e=>{if(e.target.classList.contains('blank')&&(e.key=='Enter'||e.key==' ')){e.preventDefault();reveal(e)}};
  let k=0;const tk=()=>{k++;$$('.topic[data-i]').forEach(c=>{const f=S[P(c.id).scene+'_tick'];if(f)f($('svg',c),P(c.id).scene=='race'?k:k>>1,+c.dataset.i)})};tk();if(!still)ticker=setInterval(tk,380)}
+function basics(){app.innerHTML=`<div class="mem"><h1 class="pt">📖 Basics</h1><p class="ps">If a word or symbol in a proof is not clear, look here first.</p><h2>🧭 Which proof do I write?</h2><div class="gd">${GUIDE.map(g=>`<a href="#${g[2]}"><b>${g[0]}</b><span>${g[1]}</span></a>`).join('')}</div>${BASICS.map(([h,l])=>`<h2>${h}</h2><dl class="df">${l.map(([a,b])=>`<div><dt>${a}</dt><dd>${math(b)}</dd></div>`).join('')}</dl>`).join('')}</div>`}
 function memory(){app.innerHTML=`<div class="mem"><h1 class="pt">🧠 Memory Tricks</h1><p class="ps">Every proof in one line. Turn on self-test, say it aloud, then tap the card to check.</p><label class="st"><input type="checkbox" id="hideall"> Self-test mode (hide the answers)</label>
- <div class="chain"><span class="m">L ⊆ NL ⊆ P ⊆ NP ⊆ PSPACE = NPSPACE ⊆ EXPTIME</span><p><b>Proven different:</b> P ⊊ EXPTIME, NL ⊊ PSPACE, L ⊊ PSPACE</p><p><b>Still open:</b> P vs NP, P vs PSPACE, NP vs coNP, L vs NL</p></div>
+ <div class="chain"><span class="m">L ⊆ NL ⊆ P ⊆ NP ⊆ PSPACE = NPSPACE ⊆ EXPTIME</span><p><b>Proven different:</b> P ⊊ EXPTIME, NL ⊊ PSPACE, L ⊊ PSPACE, PSPACE ⊊ EXPSPACE</p><p><b>Still open:</b> P vs NP, P vs PSPACE, NP vs coNP, L vs NL</p></div>
  ${GROUPS.map(g=>`<h2>${g.ic} ${g.name}</h2><p class="code">${g.code}</p><p>“${g.say}”</p><div class="mg">${ALL.filter(x=>x.g==g).map(x=>`<button class="mc"><b>${x.p.name}</b><i>${x.p.rem}</i><span class="o">${math(x.p.one)}</span></button>`).join('')}</div>`).join('')}</div>`;
  $('#hideall').onchange=e=>{$('.mem').classList.toggle('hide',e.target.checked);$$('.mc').forEach(c=>c.classList.remove('show'))};$('.mem').onclick=e=>{const c=e.target.closest('.mc');if(c)c.classList.toggle('show')}}
 const filt=(cur,extra='')=>`<div class="seg" role="group" aria-label="Choose a part"><button data-f="" aria-pressed="${!cur}">All</button>${GROUPS.map(g=>`<button data-f="${g.id}" aria-pressed="${cur==g.id}">${g.ic} ${g.tab}</button>`).join('')}${extra}</div>`;
 let fc={f:'',i:0,d:null};
-function cards(){const mk=()=>GROUPS.filter(g=>!fc.f||g.id==fc.f).flatMap(g=>g.topics.flatMap(t=>[...T[t].proofs.map(p=>({c:T[t].title,q:p.ask+' Name the lines in order.',a:`<ol class="in">${p.lines.map(l=>`<li>${l.h}</li>`).join('')}</ol><p style="margin-top:8px"><b>${p.rem}</b></p>`})),...T[t].qs.map(q=>({c:T[t].title,q:q[0],a:ansOf(q)}))]));
+function cards(){const mk=()=>fc.f=='basics'?BASICS.slice(1).flatMap(([h,l])=>l.map(([a,b])=>({c:h,q:a,a:math(b)}))):GROUPS.filter(g=>!fc.f||g.id==fc.f).flatMap(g=>g.topics.flatMap(t=>[...T[t].proofs.map(p=>({c:T[t].title,q:p.ask+' Name the lines in order.',a:`<ol class="in">${p.lines.map(l=>`<li>${l.h}</li>`).join('')}</ol><p style="margin-top:8px"><b>${p.rem}</b></p>`})),...T[t].qs.map(q=>({c:T[t].title,q:q[0],a:ansOf(q)}))]));
  if(!fc.d)fc.d=mk();const x=fc.d[fc.i];
- app.innerHTML=`<div class="mid"><h1>🃏 Flashcards</h1><p>Tap the card to flip it. The ← and → keys also work.</p>${filt(fc.f)}<div class="fc" role="button" tabindex="0" aria-label="Flip the card"><div class="fi"><div class="ff fa"><span class="fm">${x.c}</span><div><p class="q">${x.q}</p><p style="color:var(--mut);margin-top:12px">tap to see the answer</p></div></div><div class="ff fb" aria-hidden="true"><span class="fm">Answer</span><div>${x.a}</div></div></div></div><div class="fn"><button class="btn" id="fp">← Previous</button><span>${fc.i+1} / ${fc.d.length}</span><button class="btn v" id="fs">🔀 Shuffle</button><button class="btn f" id="fx">Next →</button></div></div>`;
+ app.innerHTML=`<div class="mid"><h1>🃏 Flashcards</h1><p>Tap the card to flip it. The ← and → keys also work.</p>${filt(fc.f,`<button data-f="basics" aria-pressed="${fc.f=='basics'}">📖 Basics</button>`)}<div class="fc" role="button" tabindex="0" aria-label="Flip the card"><div class="fi"><div class="ff fa"><span class="fm">${x.c}</span><div><p class="q">${x.q}</p><p style="color:var(--mut);margin-top:12px">tap to see the answer</p></div></div><div class="ff fb" aria-hidden="true"><span class="fm">Answer</span><div>${x.a}</div></div></div></div><div class="fn"><button class="btn" id="fp">← Previous</button><span>${fc.i+1} / ${fc.d.length}</span><button class="btn v" id="fs">🔀 Shuffle</button><button class="btn f" id="fx">Next →</button></div></div>`;
  const f=$('.fc'),fl=()=>{const o=f.classList.toggle('flip');$('.fb').setAttribute('aria-hidden',!o);$('.fa').setAttribute('aria-hidden',o)};f.onclick=fl;f.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();fl()}};
  cards.go=n=>{fc.i=(fc.i+n+fc.d.length)%fc.d.length;cards()};$('#fp').onclick=()=>cards.go(-1);$('#fx').onclick=()=>cards.go(1);$('#fs').onclick=()=>{fc.d=shuf(fc.d);fc.i=0;cards()};$$('[data-f]').forEach(b=>b.onclick=()=>{fc={f:b.dataset.f,i:0,d:null};cards()})}
 let qz={f:''};
@@ -604,14 +681,14 @@ function mock(){const pr=shuf(GROUPS.slice()).slice(0,3).map(g=>({...shuf(ALL.fi
  const next=()=>{const i=res.length,x=it[i],add=ok=>{res.push({x,ok});next()};
   if(!x){const bad=res.filter(r=>!r.ok);wrap(`<div style="text-align:center"><p class="big">${res.length-bad.length} / ${res.length}</p></div>${bad.length?`<p><b>Go back to:</b></p><div class="acts">${[...new Map(bad.map(r=>[r.x.p?r.x.p.id:'q-'+r.x.t,r.x.p?r.x.p.name:'❓ '+T[r.x.t].title]))].map(([h,n])=>`<a class="btn" href="#${h}">${n}</a>`).join('')}</div>`:'<p style="text-align:center">🎉 Nothing to repeat from this one.</p>'}<div class="acts"><button class="btn f" id="ag">New mock exam</button></div>`);$('#ag').onclick=mock;return}
   wrap(`<div class="qt"><span>${x.p?'Proof':'Question'} ${i+1} of ${it.length}</span></div><div class="qb"><div style="width:${i/it.length*100}%"></div></div><div id="mk"></div>`);
-  if(x.p)answer($('#mk'),x.p,3,add);else{$('#mk').innerHTML=`<p class="qq">${x.q[0]}</p><div class="acts"><button class="btn f" id="sa">Show the answer</button></div>`;$('#sa').onclick=()=>{$('#mk').innerHTML=`<p class="qq">${x.q[0]}</p><div class="xp">${ansOf(x.q)}</div><div class="acts"><button class="btn f" id="y">I got it right</button><button class="btn" id="no">I missed it</button></div>`;$('#y').onclick=()=>add(1);$('#no').onclick=()=>add(0)}}};next()}
+  if(x.p)answer($('#mk'),x.p,4,add);else{$('#mk').innerHTML=`<p class="qq">${x.q[0]}</p><div class="acts"><button class="btn f" id="sa">Show the answer</button></div>`;$('#sa').onclick=()=>{$('#mk').innerHTML=`<p class="qq">${x.q[0]}</p><div class="xp">${ansOf(x.q)}</div><div class="acts"><button class="btn f" id="y">I got it right</button><button class="btn" id="no">I missed it</button></div>`;$('#y').onclick=()=>add(1);$('#no').onclick=()=>add(0)}}};next()}
 /* ---- routes: a tab, a proof id, q-<topic>, or an old p21-style link ---- */
 let here='';
 function route(){const h=location.hash.slice(1),old=h.split('-')[0];let g=GROUPS.find(g=>g.id==h),target='';
  if(!g){const x=ALL.find(x=>x.p.id==h);if(x){g=x.g;target=h}else{const t=h.startsWith('q-')?h.slice(2):T[old]?old:'';if(T[t]){g=GROUPS.find(g=>g.topics.includes(t));target=h.startsWith('q-')?h:T[t].proofs[0].id}}}
- const view=g?g.id:({sheet:'memory',memory:'memory',cards:'cards',quiz:'quiz',mock:'mock'})[h]||'start';
+ const view=g?g.id:({basics:'basics',sheet:'memory',memory:'memory',cards:'cards',quiz:'quiz',mock:'mock'})[h]||'start';
  $$('.tab').forEach(b=>{const on=b.dataset.k==(view=='mock'?'quiz':view);b.setAttribute('aria-selected',on);if(on){const n=$('#tabs');n.scrollLeft=b.offsetLeft-n.offsetLeft-(n.clientWidth-b.offsetWidth)/2}});
- if(view!=here||!g){clearInterval(ticker);Object.values(plays).forEach(clearTimeout);plays={};here=view;g?chapter(g):({start,memory,cards,quiz,mock})[view]();if(!target)scrollTo({top:0,behavior:'instant'})}
+ if(view!=here||!g){clearInterval(ticker);Object.values(plays).forEach(clearTimeout);plays={};here=view;g?chapter(g):({start,basics,memory,cards,quiz,mock})[view]();if(!target)scrollTo({top:0,behavior:'instant'})}
  if(target)$('#'+target).scrollIntoView();else if(g)scrollTo(0,0)}
 const size=()=>{const h=$('.header').offsetHeight;document.documentElement.style.setProperty('--hh',h+'px');document.documentElement.style.scrollPaddingTop=h+14+'px'};const ro=new ResizeObserver(size);ro.observe($('.header'));size();
 addEventListener('hashchange',route);addEventListener('keydown',e=>{if(here=='cards'){if(e.key=='ArrowRight')cards.go(1);if(e.key=='ArrowLeft')cards.go(-1)}});count();route();

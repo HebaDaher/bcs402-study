@@ -6,7 +6,7 @@
 
 ## What it covers
 
-A **Basics** page explains every symbol, word and class in plain English, and how to know which proof a question needs.
+A **Basics** page shows the big picture of the course on one map, and explains every symbol, word and class in plain English, and how to know which proof a question needs.
 
 Then 21 proofs, grouped into 4 kinds:
 
@@ -17,11 +17,12 @@ Then 21 proofs, grouped into 4 kinds:
 
 ## How each topic works
 
-1. A short summary
+1. **Understand it first:** the question, the trick and why it works, in simple words
 2. A whiteboard drawing that plays the proof line by line
-3. The full answer, with a plain explanation for each line. Practise it with hidden key words, headings only, or a blank page
-4. A memory hook and exam tips
-5. Questions with answers (73 in total)
+3. The full proof, with a plain explanation for each line. Practise it with hidden key words or headings only
+4. **Type & check:** type the proof yourself; the tool checks the key points a marker looks for and shows what is missing
+5. A memory hook and exam tips
+6. Questions with answers (73 in total)
 
 There are also flashcards, a "which line comes next?" quiz and a mock exam. Progress is saved in your browser.
 

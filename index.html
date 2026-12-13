@@ -361,13 +361,13 @@ p48:{title:'P is strictly inside EXPTIME',short:'P ⊊ EXPTIME',link:'tools/p48-
  proofs:[{id:'pex',name:'P ⊊ EXPTIME',ask:'Prove that P ⊊ EXPTIME.',slide:'27 and 28',scene:'pex',how:'Proof using the time hierarchy theorem',
   idea:'Strictly inside means two things: $P ⊆ EXPTIME$, <b>and</b> some language $A$ is in EXPTIME but not in P. The time hierarchy theorem gives you $A$.',
   lines:[
-  {h:'Define both',t:'By definition, $$P = ⋃_{k≥1} TIME(n^k)$$ $$EXPTIME = ⋃_{k≥1} TIME(2^{n^k})$$ Since every polynomial is [[eventually bounded by an exponential]], [[$P ⊆ EXPTIME$]].',w:'This is the easy half: inside.'},
-  {h:'Choose 2ⁿ',t:'Choose [[$t(n) = 2^n$]], which is [[time-constructible]] and satisfies $t(n) ≥ n log n$.',w:'Show the theorem is allowed before you use it. 2ⁿ grows faster than every polynomial.'},
-  {h:'Apply the theorem',t:'By the [[Time Hierarchy Theorem]], there exists a language $A$ such that $$A ∈ TIME(2^n)$$ but $$A ∉ TIME(o(2^n / n))$$ since [[$log 2^n = n$]].',w:'t / log t = 2ⁿ / n.'},
-  {h:'Beat every polynomial',t:'For every constant $k$, [[$n^k = o(2^n / n)$]], because $n^{k+1} / 2^n → 0$. Therefore, $A ∉ TIME(n^k)$ for [[every $k$]], implying [[$A ∉ P$]].',w:'The exponential curve passes the polynomial and never comes back. The picture uses k = 3.'},
-  {h:'Conclude',t:'Since [[$A ∈ EXPTIME$ but $A ∉ P$]], and $P ⊆ EXPTIME$, the containment is strict.',w:'Inside, and not equal.'}],
-  box:'$P ⊊ EXPTIME$',rem:'Define, choose 2ⁿ, apply, beat every nᵏ, conclude',one:'Time hierarchy with $t = 2^n$ gives $A$. $n^k = o(2^n / n)$ for every $k$, so $A ∉ P$.'}],
- traps:['It is <b>one</b> language A that is outside TIME(nᵏ) for <b>every</b> k.','Justify step 4 with the limit: lim nᵏ / (2ⁿ/n) = lim nᵏ⁺¹ / 2ⁿ = 0.','P ⊊ EXPTIME does <b>not</b> give P ⊊ NP.'],
+  {h:'Inside',t:'First, [[$P ⊆ EXPTIME$]], since every polynomial is [[eventually bounded by an exponential]].',w:'This is the easy half: everything in P is also in EXPTIME.'},
+  {h:'Choose t(n) = 2ⁿ',t:'By the [[Time Hierarchy Theorem]], choosing [[$t(n) = 2^n$]], there exists a language $A$ that [[can be decided in]] $$O(2^n)$$',w:'The theorem gives us one special language A. A can be solved in about 2ⁿ steps.'},
+  {h:'But not faster',t:'but [[cannot be decided in]]: $$o(2^n / log_2 2^n) = o(2^n / n)$$',w:'The theorem divides by log t. Here log₂ 2ⁿ = n, so the limit is 2ⁿ / n.'},
+  {h:'No polynomial works',t:'Since [[every polynomial $n^k$ grows slower than $2^n / n$]], [[no polynomial-time algorithm]] can decide $A$.',w:'The red curve 2ⁿ / n passes every polynomial and never comes back. So no nᵏ is enough time for A.'},
+  {h:'Conclude',t:'Therefore: [[$A ∈ EXPTIME$ and $A ∉ P$]].',w:'A is inside the big class and outside the small one, so the two classes are not equal.'}],
+  pre:'Hence,',box:'$P ⊊ EXPTIME$',rem:'Inside, choose 2ⁿ, not faster than 2ⁿ / n, no polynomial, conclude',one:'$P ⊆ EXPTIME$. Time hierarchy with $t(n) = 2^n$: $A$ in $O(2^n)$, not in $o(2^n / n)$. Every $n^k$ is slower, so $A ∉ P$.'}],
+ traps:['It is <b>one</b> language A that is outside TIME(nᵏ) for <b>every</b> k.','If asked <b>why</b> nᵏ grows slower: lim nᵏ / (2ⁿ/n) = lim nᵏ⁺¹ / 2ⁿ = 0.','P ⊊ EXPTIME does <b>not</b> give P ⊊ NP.'],
  qs:[
  ['Name a language in EXPTIME but not in P.','The diagonal language from the time hierarchy proof with $t = 2^n$. A natural example is <b>generalized chess</b>, which is EXPTIME-complete.'],
  ['Why can we prove P ⊊ EXPTIME but not P ⊊ NP?','The time hierarchy compares time bounds for the <b>same</b> deterministic machines. NP uses nondeterminism, and no hierarchy theorem connects the two.'],
@@ -672,7 +672,9 @@ function answer(el,p,m,done){const li=f=>`<ol class="ls">${p.lines.map(f).join('
 /* ---- type the proof, then check the key points ---- */
 const SUBS={'⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9','ⁿ':'n','ᵏ':'k','ⁱ':'i','⁻':'-','⁺':'+','ᴼ':'o','⁽':'(','⁾':')','ᶠ':'f','₀':'0','₁':'1','₂':'2','₃':'3','₄':'4','ᵢ':'i','ⱼ':'j','ₖ':'k','ₙ':'n','ₚ':'p','ₘ':'m','ᵐ':'m'};
 const STOP=new Set('the a an of to in is are and or for each every with by on at as be it its that this from which can all any some'.split(' '));
-const norm=s=>s.replace(/<[^>]+>/g,' ').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/./gu,c=>SUBS[c]??c)
+const LTX=[[/\\notin/g,'∉'],[/\\in\b/g,'∈'],[/\\subsetneq/g,'⊊'],[/\\subseteq/g,'⊆'],[/\\subset\b/g,'⊂'],[/\\leq?\b/g,'≤'],[/\\geq?\b/g,'≥'],[/\\neq?\b/g,'≠'],[/\\exists/g,'∃'],[/\\forall/g,'∀'],[/\\wedge|\\land/g,'∧'],[/\\vee|\\lor/g,'∨'],[/\\neg|\\lnot/g,'¬'],[/\\iff|\\Leftrightarrow/g,'⟺'],[/\\Rightarrow|\\implies/g,'⇒'],[/\\to\b|\\rightarrow/g,'→'],[/\\times/g,'×'],[/\\cdot/g,'·'],[/\\phi|\\varphi/g,'φ'],[/\\tau/g,'τ'],[/\\pi/g,'π'],[/\\langle/g,'⟨'],[/\\rangle/g,'⟩'],[/\\setminus/g,'∖'],[/\\bigcup|\\cup/g,'⋃'],[/\\Theta/g,'Θ'],[/\\(text|mathrm|mathit|boxed|operatorname)\{([^{}]*)\}/g,' $2 '],[/\\frac\{((?:[^{}]|\{[^{}]*\})*)\}\{((?:[^{}]|\{[^{}]*\})*)\}/g,'$1/$2'],[/\\(left|right|quad|qquad|displaystyle|[,;!:]|\(|\)|\[|\])/g,' '],[/\\log/g,'log']];
+const unltx=s=>LTX.reduce((t,[r,v])=>t.replace(r,v),s);
+const norm=s=>unltx(s).replace(/<[^>]+>/g,' ').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/./gu,c=>SUBS[c]??c)
  .replace(/<=>|<->|⇔/g,'⟺').replace(/-->|->|⟶/g,'→').replace(/=>/g,'⇒').replace(/<=/g,'≤').replace(/>=/g,'≥').replace(/!=/g,'≠').replace(/\bphi\b/gi,'φ').replace(/\btau\b/gi,'τ').replace(/\bpi\b/gi,'π').replace(/⟺/g,' iff ').replace(/∉/g,' not in ').replace(/∈/g,' in ').replace(/\)\s*x\s*(?=[o(\d])/gi,') * ').replace(/\btimes\b/gi,' * ').replace(/[×·*]/g,' * ').replace(/\bx\b(?=\s*\()/g,'×').toLowerCase().replace(/[$^_{}~]/g,'').replace(/\s+/g,' ').trim();
 const tight=s=>s.replace(/[\s.,;:'"`()\[\]\\∖\-−–|]/g,'');
 function hasKey(T,k){const K=norm(k),ct=tight(T);if(!K)return true;if(ct.includes(tight(K)))return true;

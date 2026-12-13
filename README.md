@@ -6,6 +6,8 @@
 
 ## What it covers
 
+An **Exam focus** page collects everything the lecturer stressed in the final review session (highlighted in pink across the tool), with the chain of reductions and a 27-question focus test.
+
 A **Basics** page shows the big picture of the course on one map, and explains every symbol, word and class in plain English, and how to know which proof a question needs.
 
 Then 21 proofs, grouped into 4 kinds:
